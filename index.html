@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ashwin Krishna E — Portfolio</title>
+  <meta name="description" content="Portfolio of Ashwin Krishna E, Java Developer & Web Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Replace Inter with Poppins for a more professional look -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <!-- REPLACED: logo text with profile image -->
+      <div class="logo">
+        <img src="ashwinpic.jpg" alt="Ashwin Krishna E profile" class="logo-img" />
+      </div>
+      <div class="brand-text">
+        <strong id="brandName">Ashwin Krishna E</strong>
+        <span id="brandRole">Java Developer & Web Developer</span>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Primary">
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">Objective</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M12 3a9 9 0 0 0 0 18 9 9 0 0 1 0-18z" fill="currentColor"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Sections will be injected by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Ashwin Krishna E. All rights reserved.</small>
+  </footer>
+
+  <noscript>Please enable JavaScript to view this site.</noscript>
+  <script src="app.js"></script>
+</body>
+</html>
